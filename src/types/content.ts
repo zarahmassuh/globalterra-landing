@@ -169,6 +169,7 @@ export interface CoverageAndContactConfig {
   readonly contactId: string;
   readonly header: SectionHeading;
   readonly zonesTitle: string;
+  readonly primaryZoneBadge: string;
   readonly zones: readonly CoverageZone[];
   readonly coverageFootnote: string;
   readonly existingClient: ExistingClientChannel;
@@ -181,6 +182,7 @@ export interface FooterConfig {
   readonly quickLinksTitle: string;
   readonly contactTitle: string;
   readonly copyrightHolder: string;
+  readonly rightsReservedLabel: string;
 }
 
 export interface SiteConfig {

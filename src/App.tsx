@@ -1,4 +1,7 @@
+import { CoverageAndContact } from './components/sections/CoverageAndContact';
+import { Footer } from './components/sections/Footer';
 import { Hero } from './components/sections/Hero';
+import { HowWeWork } from './components/sections/HowWeWork';
 import { Navbar } from './components/sections/Navbar';
 import { PortfolioSection } from './components/sections/PortfolioSection';
 import { ValueProposition } from './components/sections/ValueProposition';
@@ -16,7 +19,19 @@ export function App() {
         />
         <ValueProposition valueProposition={siteConfig.valueProposition} />
         <PortfolioSection portfolio={siteConfig.portfolio} />
+        <HowWeWork howWeWork={siteConfig.howWeWork} />
+        <CoverageAndContact
+          coverageAndContact={siteConfig.coverageAndContact}
+          contact={siteConfig.contact}
+        />
       </main>
+      <Footer
+        brand={siteConfig.brand}
+        links={siteConfig.navbar.links}
+        contact={siteConfig.contact}
+        existingClient={siteConfig.coverageAndContact.existingClient}
+        footer={siteConfig.footer}
+      />
     </div>
   );
 }

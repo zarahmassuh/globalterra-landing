@@ -174,6 +174,7 @@ export const siteConfig: SiteConfig = {
         'Organizamos nuestra fuerza de ventas y distribución por rutas zonales para garantizar visitas regulares y entregas puntuales.',
     },
     zonesTitle: 'Zonas de cobertura comercial',
+    primaryZoneBadge: 'Zona base',
     zones: [
       {
         name: 'San Nicolás de los Arroyos',
@@ -291,5 +292,6 @@ export const siteConfig: SiteConfig = {
     quickLinksTitle: 'Secciones',
     contactTitle: 'Contacto y ubicación',
     copyrightHolder: 'Globalterra S.A.',
+    rightsReservedLabel: 'Todos los derechos reservados.',
   },
 };
