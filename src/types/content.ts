@@ -27,6 +27,8 @@ export interface BrandAssetsConfig {
 }
 
 export interface NavbarConfig {
+  readonly skipToContentLabel: string;
+  readonly brandHomeAriaLabel: string;
   readonly links: readonly NavLinkItem[];
   readonly ctaLabel: string;
   readonly ctaHref: `#${string}`;

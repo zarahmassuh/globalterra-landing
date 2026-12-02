@@ -11,6 +11,8 @@ export const siteConfig: SiteConfig = {
     markLogoAlt: 'Isotipo Globalterra S.A.',
   },
   navbar: {
+    skipToContentLabel: 'Ir al contenido principal',
+    brandHomeAriaLabel: 'Globalterra S.A. - Ir al inicio',
     links: [
       { label: 'Propuesta', href: '#propuesta' },
       { label: 'Portafolio', href: '#portafolio' },
