@@ -1,5 +1,7 @@
 import { Hero } from './components/sections/Hero';
 import { Navbar } from './components/sections/Navbar';
+import { PortfolioSection } from './components/sections/PortfolioSection';
+import { ValueProposition } from './components/sections/ValueProposition';
 import { siteConfig } from './data/siteConfig';
 
 export function App() {
@@ -12,6 +14,8 @@ export function App() {
           hero={siteConfig.hero}
           contact={siteConfig.contact}
         />
+        <ValueProposition valueProposition={siteConfig.valueProposition} />
+        <PortfolioSection portfolio={siteConfig.portfolio} />
       </main>
     </div>
   );
